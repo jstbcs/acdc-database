@@ -655,11 +655,11 @@ dataset54 <- as.data.frame(kucina_tasks[[2]]) %>%
                    ifelse(Block == 0, 36, # Block 20 in session 2 is coded as 0, should be 36
                           Block + 16)), # Start counting from 16 for 2nd session
     trial = Trial, 
-    congruency = condition,
+    congruency = Conflict,
     between = NA, # between manipulation was task type
     within = Double + 1, 
     accuracy = ifelse(R == S, 1, 0),
-    rt = ifelse(RT > 1, NA, RT) # exclude rt outliers
+    rt = RT # exclude rt outliers
     ) %>%  
   select(datasetid, subject, block, trial, congruency, between, within, accuracy, rt)
 
