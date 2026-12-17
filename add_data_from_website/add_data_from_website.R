@@ -101,7 +101,7 @@ arguments <- list() %>%
     con,
     "publication_code",
     "equal",
-    "enkavi_2019_large" # change this to the publication ID that you want to check
+    "kucina_2023_calibration" # change this to the publication ID that you want to check
   )
 
 
